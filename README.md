@@ -42,7 +42,7 @@ Advanced modules are beta and should be tested in non-production first:
 
 ```bash
 # 1) Clone and enter project
-git clone <your-repo-url> sza
+git clone https://github.com/Sarrvessh/SZA
 cd sza
 
 # 2) Create and activate virtual environment
